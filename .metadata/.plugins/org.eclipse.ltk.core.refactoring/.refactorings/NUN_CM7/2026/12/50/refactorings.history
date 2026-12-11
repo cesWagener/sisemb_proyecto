@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;NUN_CM7/Core/Src/interpretNunchuck.s&apos; to &apos;funcion.s&apos;" description="Rename resource &apos;interpretNunchuck.s&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Src/interpretNunchuck.s" name="funcion.s" stamp="1797018396040" updateReferences="true"/>
+</session>

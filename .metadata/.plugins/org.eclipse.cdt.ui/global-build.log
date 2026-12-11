@@ -1,59 +1,52 @@
-20:06:25 **** Incremental Build of configuration Debug for project NUN_CM7 ****
+21:04:44 **** Incremental Build of configuration Debug for project NUN_CM7 ****
 make -j28 all 
-arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx -DUSE_PWR_DIRECT_SMPS_SUPPLY -c -I../Core/Inc -I../../Drivers/STM32H7xx_HAL_Driver/Inc -I../../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx -c -I../Core/Inc -I../../Drivers/STM32H7xx_HAL_Driver/Inc -I../../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
 ../Core/Src/main.c: In function 'I2C1_SendBlock':
-../Core/Src/main.c:76:56: warning: pointer targets in passing argument 3 of 'HAL_I2C_Master_Transmit' differ in signedness [-Wpointer-sign]
-   76 |   ret = HAL_I2C_Master_Transmit(&hi2c4, ADDR_NUNCHUCK, buf, num, HAL_MAX_DELAY);
+../Core/Src/main.c:83:56: warning: pointer targets in passing argument 3 of 'HAL_I2C_Master_Transmit' differ in signedness [-Wpointer-sign]
+   83 |   ret = HAL_I2C_Master_Transmit(&hi2c4, ADDR_NUNCHUCK, buf, num, HAL_MAX_DELAY);
       |                                                        ^~~
       |                                                        |
       |                                                        char *
-In file included from ../Core/Inc/stm32h7xx_hal_conf.h:366,
+In file included from ../Core/Inc/stm32h7xx_hal_conf.h:362,
                  from ../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h:29,
                  from ../Core/Inc/main.h:30,
                  from ../Core/Src/main.c:21:
-../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_i2c.h:624:98: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'char *'
-  624 | HAL_StatusTypeDef HAL_I2C_Master_Transmit(I2C_HandleTypeDef *hi2c, uint16_t DevAddress, uint8_t *pData,
+../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_i2c.h:621:98: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'char *'
+  621 | HAL_StatusTypeDef HAL_I2C_Master_Transmit(I2C_HandleTypeDef *hi2c, uint16_t DevAddress, uint8_t *pData,
       |                                                                                         ~~~~~~~~~^~~~~
-../Core/Src/main.c: In function 'enviar_serie':
-../Core/Src/main.c:80:35: warning: pointer targets in passing argument 2 of 'HAL_UART_Transmit' differ in signedness [-Wpointer-sign]
-   80 |         HAL_UART_Transmit(&huart1,buf,sizeof(buf),100);
-      |                                   ^~~
-      |                                   |
-      |                                   char *
-In file included from ../Core/Inc/stm32h7xx_hal_conf.h:462:
-../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart.h:1634:79: note: expected 'const uint8_t *' {aka 'const unsigned char *'} but argument is of type 'char *'
- 1634 | HAL_StatusTypeDef HAL_UART_Transmit(UART_HandleTypeDef *huart, const uint8_t *pData, uint16_t Size, uint32_t Timeout);
-      |                                                                ~~~~~~~~~~~~~~~^~~~~
-arm-none-eabi-gcc -o "NUN_CM7.elf" @"objects.list"   -mcpu=cortex-m7 -T"C:\Users\dmaybao\Desktop\PROY\NUN\CM7\STM32H747XIHX_FLASH.ld" --specs=nosys.specs -Wl,-Map="NUN_CM7.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:276:22: warning: pointer targets in passing argument 1 of 'enviar_serie' differ in signedness [-Wpointer-sign]
+  276 |         enviar_serie(cadena);HAL_Delay(1);
+      |                      ^~~~~~
+      |                      |
+      |                      char *
+../Core/Src/main.c:86:29: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'char *'
+   86 | void enviar_serie(uint8_t * cad) {
+      |                   ~~~~~~~~~~^~~
+../Core/Src/main.c:290:22: warning: pointer targets in passing argument 1 of 'enviar_serie' differ in signedness [-Wpointer-sign]
+  290 |         enviar_serie("Error");
+      |                      ^~~~~~~
+      |                      |
+      |                      char *
+../Core/Src/main.c:86:29: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'char *'
+   86 | void enviar_serie(uint8_t * cad) {
+      |                   ~~~~~~~~~~^~~
+arm-none-eabi-gcc -o "NUN_CM7.elf" @"objects.list"   -mcpu=cortex-m7 -T"C:\Users\dmaybao\Desktop\sisemb_proyecto\NUN\CM7\STM32H747XIHX_FLASH.ld" --specs=nosys.specs -Wl,-Map="NUN_CM7.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 C:/ST/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.win32_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: warning: NUN_CM7.elf has a LOAD segment with RWX permissions
 Finished building target: NUN_CM7.elf
  
 arm-none-eabi-size  NUN_CM7.elf 
 arm-none-eabi-objdump -h -S NUN_CM7.elf  > "NUN_CM7.list"
    text	   data	    bss	    dec	    hex	filename
-  27520	    124	   2172	  29816	   7478	NUN_CM7.elf
+  26108	    124	   2164	  28396	   6eec	NUN_CM7.elf
 Finished building: default.size.stdout
  
 Finished building: NUN_CM7.list
  
-20:06:28 **** Incremental Build of configuration Debug for project NUN_CM7 ****
+21:04:48 **** Incremental Build of configuration Debug for project NUN_CM7 ****
 make -j28 all 
 arm-none-eabi-size  NUN_CM7.elf 
    text	   data	    bss	    dec	    hex	filename
-  27520	    124	   2172	  29816	   7478	NUN_CM7.elf
-Finished building: default.size.stdout
- 
-20:07:17 **** Incremental Build of configuration Debug for project NUN_CM7 ****
-make -j28 all 
-arm-none-eabi-size  NUN_CM7.elf 
-   text	   data	    bss	    dec	    hex	filename
-  27520	    124	   2172	  29816	   7478	NUN_CM7.elf
-Finished building: default.size.stdout
- 
-20:10:55 **** Incremental Build of configuration Debug for project NUN_CM7 ****
-make -j28 all 
-arm-none-eabi-size  NUN_CM7.elf 
-   text	   data	    bss	    dec	    hex	filename
-  27520	    124	   2172	  29816	   7478	NUN_CM7.elf
+  26108	    124	   2164	  28396	   6eec	NUN_CM7.elf
 Finished building: default.size.stdout
  

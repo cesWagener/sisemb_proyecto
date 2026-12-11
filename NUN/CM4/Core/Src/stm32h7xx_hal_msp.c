@@ -17,6 +17,7 @@
   ******************************************************************************
   */
 /* USER CODE END Header */
+
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 /* USER CODE BEGIN Includes */
@@ -63,7 +64,6 @@ void HAL_TIM_MspPostInit(TIM_HandleTypeDef *htim);
   */
 void HAL_MspInit(void)
 {
-
   /* USER CODE BEGIN MspInit 0 */
 
   /* USER CODE END MspInit 0 */
@@ -78,19 +78,19 @@ void HAL_MspInit(void)
 }
 
 /**
-  * @brief ADC MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param hadc: ADC handle pointer
-  * @retval None
-  */
+* @brief ADC MSP Initialization
+* This function configures the hardware resources used in this example
+* @param hadc: ADC handle pointer
+* @retval None
+*/
 void HAL_ADC_MspInit(ADC_HandleTypeDef* hadc)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   if(hadc->Instance==ADC1)
   {
-    /* USER CODE BEGIN ADC1_MspInit 0 */
+  /* USER CODE BEGIN ADC1_MspInit 0 */
 
-    /* USER CODE END ADC1_MspInit 0 */
+  /* USER CODE END ADC1_MspInit 0 */
     /* Peripheral clock enable */
     __HAL_RCC_ADC12_CLK_ENABLE();
 
@@ -103,15 +103,15 @@ void HAL_ADC_MspInit(ADC_HandleTypeDef* hadc)
 
     HAL_SYSCFG_AnalogSwitchConfig(SYSCFG_SWITCH_PA1, SYSCFG_SWITCH_PA1_OPEN);
 
-    /* USER CODE BEGIN ADC1_MspInit 1 */
+  /* USER CODE BEGIN ADC1_MspInit 1 */
 
-    /* USER CODE END ADC1_MspInit 1 */
+  /* USER CODE END ADC1_MspInit 1 */
   }
   else if(hadc->Instance==ADC3)
   {
-    /* USER CODE BEGIN ADC3_MspInit 0 */
+  /* USER CODE BEGIN ADC3_MspInit 0 */
 
-    /* USER CODE END ADC3_MspInit 0 */
+  /* USER CODE END ADC3_MspInit 0 */
     /* Peripheral clock enable */
     __HAL_RCC_ADC3_CLK_ENABLE();
 
@@ -131,38 +131,38 @@ void HAL_ADC_MspInit(ADC_HandleTypeDef* hadc)
 
     HAL_SYSCFG_AnalogSwitchConfig(SYSCFG_SWITCH_PC3, SYSCFG_SWITCH_PC3_OPEN);
 
-    /* USER CODE BEGIN ADC3_MspInit 1 */
+  /* USER CODE BEGIN ADC3_MspInit 1 */
 
-    /* USER CODE END ADC3_MspInit 1 */
+  /* USER CODE END ADC3_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief ADC MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param hadc: ADC handle pointer
-  * @retval None
-  */
+* @brief ADC MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param hadc: ADC handle pointer
+* @retval None
+*/
 void HAL_ADC_MspDeInit(ADC_HandleTypeDef* hadc)
 {
   if(hadc->Instance==ADC1)
   {
-    /* USER CODE BEGIN ADC1_MspDeInit 0 */
+  /* USER CODE BEGIN ADC1_MspDeInit 0 */
 
-    /* USER CODE END ADC1_MspDeInit 0 */
+  /* USER CODE END ADC1_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_ADC12_CLK_DISABLE();
 
-    /* USER CODE BEGIN ADC1_MspDeInit 1 */
+  /* USER CODE BEGIN ADC1_MspDeInit 1 */
 
-    /* USER CODE END ADC1_MspDeInit 1 */
+  /* USER CODE END ADC1_MspDeInit 1 */
   }
   else if(hadc->Instance==ADC3)
   {
-    /* USER CODE BEGIN ADC3_MspDeInit 0 */
+  /* USER CODE BEGIN ADC3_MspDeInit 0 */
 
-    /* USER CODE END ADC3_MspDeInit 0 */
+  /* USER CODE END ADC3_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_ADC3_CLK_DISABLE();
 
@@ -173,27 +173,27 @@ void HAL_ADC_MspDeInit(ADC_HandleTypeDef* hadc)
     */
     HAL_GPIO_DeInit(ARD_A1_GPIO_Port, ARD_A1_Pin);
 
-    /* USER CODE BEGIN ADC3_MspDeInit 1 */
+  /* USER CODE BEGIN ADC3_MspDeInit 1 */
 
-    /* USER CODE END ADC3_MspDeInit 1 */
+  /* USER CODE END ADC3_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief ETH MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param heth: ETH handle pointer
-  * @retval None
-  */
+* @brief ETH MSP Initialization
+* This function configures the hardware resources used in this example
+* @param heth: ETH handle pointer
+* @retval None
+*/
 void HAL_ETH_MspInit(ETH_HandleTypeDef* heth)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   if(heth->Instance==ETH)
   {
-    /* USER CODE BEGIN ETH_MspInit 0 */
+  /* USER CODE BEGIN ETH_MspInit 0 */
 
-    /* USER CODE END ETH_MspInit 0 */
+  /* USER CODE END ETH_MspInit 0 */
     /* Peripheral clock enable */
     __HAL_RCC_ETH1MAC_CLK_ENABLE();
     __HAL_RCC_ETH1TX_CLK_ENABLE();
@@ -216,45 +216,44 @@ void HAL_ETH_MspInit(ETH_HandleTypeDef* heth)
     GPIO_InitStruct.Pin = ETH_TX_EN_Pin|ETH_TXD1_Pin|ETH_TXD0_Pin;
     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
     GPIO_InitStruct.Pull = GPIO_NOPULL;
-    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
+    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
     GPIO_InitStruct.Alternate = GPIO_AF11_ETH;
     HAL_GPIO_Init(GPIOG, &GPIO_InitStruct);
 
     GPIO_InitStruct.Pin = ETH_MDC_SAI4_D1_Pin|ETH_RXD0_Pin|ETH_RXD1_Pin;
     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
     GPIO_InitStruct.Pull = GPIO_NOPULL;
-    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
+    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
     GPIO_InitStruct.Alternate = GPIO_AF11_ETH;
     HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
 
     GPIO_InitStruct.Pin = ETH_MDIO_Pin|ETH_REF_CLK_Pin|ETH_CRS_DV_Pin;
     GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;
     GPIO_InitStruct.Pull = GPIO_NOPULL;
-    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_HIGH;
+    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
     GPIO_InitStruct.Alternate = GPIO_AF11_ETH;
     HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN ETH_MspInit 1 */
+  /* USER CODE BEGIN ETH_MspInit 1 */
 
-    /* USER CODE END ETH_MspInit 1 */
-
+  /* USER CODE END ETH_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief ETH MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param heth: ETH handle pointer
-  * @retval None
-  */
+* @brief ETH MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param heth: ETH handle pointer
+* @retval None
+*/
 void HAL_ETH_MspDeInit(ETH_HandleTypeDef* heth)
 {
   if(heth->Instance==ETH)
   {
-    /* USER CODE BEGIN ETH_MspDeInit 0 */
+  /* USER CODE BEGIN ETH_MspDeInit 0 */
 
-    /* USER CODE END ETH_MspDeInit 0 */
+  /* USER CODE END ETH_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_ETH1MAC_CLK_DISABLE();
     __HAL_RCC_ETH1TX_CLK_DISABLE();
@@ -277,29 +276,28 @@ void HAL_ETH_MspDeInit(ETH_HandleTypeDef* heth)
 
     HAL_GPIO_DeInit(GPIOA, ETH_MDIO_Pin|ETH_REF_CLK_Pin|ETH_CRS_DV_Pin);
 
-    /* USER CODE BEGIN ETH_MspDeInit 1 */
+  /* USER CODE BEGIN ETH_MspDeInit 1 */
 
-    /* USER CODE END ETH_MspDeInit 1 */
+  /* USER CODE END ETH_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief CEC MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param hcec: CEC handle pointer
-  * @retval None
-  */
+* @brief CEC MSP Initialization
+* This function configures the hardware resources used in this example
+* @param hcec: CEC handle pointer
+* @retval None
+*/
 void HAL_CEC_MspInit(CEC_HandleTypeDef* hcec)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   RCC_PeriphCLKInitTypeDef PeriphClkInitStruct = {0};
   if(hcec->Instance==CEC)
   {
-    /* USER CODE BEGIN CEC_MspInit 0 */
+  /* USER CODE BEGIN CEC_MspInit 0 */
 
-    /* USER CODE END CEC_MspInit 0 */
-
+  /* USER CODE END CEC_MspInit 0 */
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_CEC;
@@ -326,27 +324,26 @@ void HAL_CEC_MspInit(CEC_HandleTypeDef* hcec)
     /* CEC interrupt Init */
     HAL_NVIC_SetPriority(CEC_IRQn, 0, 0);
     HAL_NVIC_EnableIRQ(CEC_IRQn);
-    /* USER CODE BEGIN CEC_MspInit 1 */
+  /* USER CODE BEGIN CEC_MspInit 1 */
 
-    /* USER CODE END CEC_MspInit 1 */
-
+  /* USER CODE END CEC_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief CEC MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param hcec: CEC handle pointer
-  * @retval None
-  */
+* @brief CEC MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param hcec: CEC handle pointer
+* @retval None
+*/
 void HAL_CEC_MspDeInit(CEC_HandleTypeDef* hcec)
 {
   if(hcec->Instance==CEC)
   {
-    /* USER CODE BEGIN CEC_MspDeInit 0 */
+  /* USER CODE BEGIN CEC_MspDeInit 0 */
 
-    /* USER CODE END CEC_MspDeInit 0 */
+  /* USER CODE END CEC_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_CEC_CLK_DISABLE();
 
@@ -357,29 +354,28 @@ void HAL_CEC_MspDeInit(CEC_HandleTypeDef* hcec)
 
     /* CEC interrupt DeInit */
     HAL_NVIC_DisableIRQ(CEC_IRQn);
-    /* USER CODE BEGIN CEC_MspDeInit 1 */
+  /* USER CODE BEGIN CEC_MspDeInit 1 */
 
-    /* USER CODE END CEC_MspDeInit 1 */
+  /* USER CODE END CEC_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief QSPI MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param hqspi: QSPI handle pointer
-  * @retval None
-  */
+* @brief QSPI MSP Initialization
+* This function configures the hardware resources used in this example
+* @param hqspi: QSPI handle pointer
+* @retval None
+*/
 void HAL_QSPI_MspInit(QSPI_HandleTypeDef* hqspi)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   RCC_PeriphCLKInitTypeDef PeriphClkInitStruct = {0};
   if(hqspi->Instance==QUADSPI)
   {
-    /* USER CODE BEGIN QUADSPI_MspInit 0 */
+  /* USER CODE BEGIN QUADSPI_MspInit 0 */
 
-    /* USER CODE END QUADSPI_MspInit 0 */
-
+  /* USER CODE END QUADSPI_MspInit 0 */
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_QSPI;
@@ -458,27 +454,26 @@ void HAL_QSPI_MspInit(QSPI_HandleTypeDef* hqspi)
     GPIO_InitStruct.Alternate = GPIO_AF9_QUADSPI;
     HAL_GPIO_Init(QSPI_BK1_IO0_GPIO_Port, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN QUADSPI_MspInit 1 */
+  /* USER CODE BEGIN QUADSPI_MspInit 1 */
 
-    /* USER CODE END QUADSPI_MspInit 1 */
-
+  /* USER CODE END QUADSPI_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief QSPI MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param hqspi: QSPI handle pointer
-  * @retval None
-  */
+* @brief QSPI MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param hqspi: QSPI handle pointer
+* @retval None
+*/
 void HAL_QSPI_MspDeInit(QSPI_HandleTypeDef* hqspi)
 {
   if(hqspi->Instance==QUADSPI)
   {
-    /* USER CODE BEGIN QUADSPI_MspDeInit 0 */
+  /* USER CODE BEGIN QUADSPI_MspDeInit 0 */
 
-    /* USER CODE END QUADSPI_MspDeInit 0 */
+  /* USER CODE END QUADSPI_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_QSPI_CLK_DISABLE();
 
@@ -504,28 +499,27 @@ void HAL_QSPI_MspDeInit(QSPI_HandleTypeDef* hqspi)
 
     HAL_GPIO_DeInit(QSPI_BK1_IO0_GPIO_Port, QSPI_BK1_IO0_Pin);
 
-    /* USER CODE BEGIN QUADSPI_MspDeInit 1 */
+  /* USER CODE BEGIN QUADSPI_MspDeInit 1 */
 
-    /* USER CODE END QUADSPI_MspDeInit 1 */
+  /* USER CODE END QUADSPI_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief RTC MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param hrtc: RTC handle pointer
-  * @retval None
-  */
+* @brief RTC MSP Initialization
+* This function configures the hardware resources used in this example
+* @param hrtc: RTC handle pointer
+* @retval None
+*/
 void HAL_RTC_MspInit(RTC_HandleTypeDef* hrtc)
 {
   RCC_PeriphCLKInitTypeDef PeriphClkInitStruct = {0};
   if(hrtc->Instance==RTC)
   {
-    /* USER CODE BEGIN RTC_MspInit 0 */
+  /* USER CODE BEGIN RTC_MspInit 0 */
 
-    /* USER CODE END RTC_MspInit 0 */
-
+  /* USER CODE END RTC_MspInit 0 */
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_RTC;
@@ -537,52 +531,50 @@ void HAL_RTC_MspInit(RTC_HandleTypeDef* hrtc)
 
     /* Peripheral clock enable */
     __HAL_RCC_RTC_ENABLE();
-    /* USER CODE BEGIN RTC_MspInit 1 */
+  /* USER CODE BEGIN RTC_MspInit 1 */
 
-    /* USER CODE END RTC_MspInit 1 */
-
+  /* USER CODE END RTC_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief RTC MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param hrtc: RTC handle pointer
-  * @retval None
-  */
+* @brief RTC MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param hrtc: RTC handle pointer
+* @retval None
+*/
 void HAL_RTC_MspDeInit(RTC_HandleTypeDef* hrtc)
 {
   if(hrtc->Instance==RTC)
   {
-    /* USER CODE BEGIN RTC_MspDeInit 0 */
+  /* USER CODE BEGIN RTC_MspDeInit 0 */
 
-    /* USER CODE END RTC_MspDeInit 0 */
+  /* USER CODE END RTC_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_RTC_DISABLE();
-    /* USER CODE BEGIN RTC_MspDeInit 1 */
+  /* USER CODE BEGIN RTC_MspDeInit 1 */
 
-    /* USER CODE END RTC_MspDeInit 1 */
+  /* USER CODE END RTC_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief SD MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param hsd: SD handle pointer
-  * @retval None
-  */
+* @brief SD MSP Initialization
+* This function configures the hardware resources used in this example
+* @param hsd: SD handle pointer
+* @retval None
+*/
 void HAL_SD_MspInit(SD_HandleTypeDef* hsd)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   RCC_PeriphCLKInitTypeDef PeriphClkInitStruct = {0};
   if(hsd->Instance==SDMMC1)
   {
-    /* USER CODE BEGIN SDMMC1_MspInit 0 */
+  /* USER CODE BEGIN SDMMC1_MspInit 0 */
 
-    /* USER CODE END SDMMC1_MspInit 0 */
-
+  /* USER CODE END SDMMC1_MspInit 0 */
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_SDMMC;
@@ -620,27 +612,26 @@ void HAL_SD_MspInit(SD_HandleTypeDef* hsd)
     GPIO_InitStruct.Alternate = GPIO_AF12_SDIO1;
     HAL_GPIO_Init(SDIO1_CMD_GPIO_Port, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN SDMMC1_MspInit 1 */
+  /* USER CODE BEGIN SDMMC1_MspInit 1 */
 
-    /* USER CODE END SDMMC1_MspInit 1 */
-
+  /* USER CODE END SDMMC1_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief SD MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param hsd: SD handle pointer
-  * @retval None
-  */
+* @brief SD MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param hsd: SD handle pointer
+* @retval None
+*/
 void HAL_SD_MspDeInit(SD_HandleTypeDef* hsd)
 {
   if(hsd->Instance==SDMMC1)
   {
-    /* USER CODE BEGIN SDMMC1_MspDeInit 0 */
+  /* USER CODE BEGIN SDMMC1_MspDeInit 0 */
 
-    /* USER CODE END SDMMC1_MspDeInit 0 */
+  /* USER CODE END SDMMC1_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_SDMMC1_CLK_DISABLE();
 
@@ -657,29 +648,28 @@ void HAL_SD_MspDeInit(SD_HandleTypeDef* hsd)
 
     HAL_GPIO_DeInit(SDIO1_CMD_GPIO_Port, SDIO1_CMD_Pin);
 
-    /* USER CODE BEGIN SDMMC1_MspDeInit 1 */
+  /* USER CODE BEGIN SDMMC1_MspDeInit 1 */
 
-    /* USER CODE END SDMMC1_MspDeInit 1 */
+  /* USER CODE END SDMMC1_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief SPDIFRX MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param hspdifrx: SPDIFRX handle pointer
-  * @retval None
-  */
+* @brief SPDIFRX MSP Initialization
+* This function configures the hardware resources used in this example
+* @param hspdifrx: SPDIFRX handle pointer
+* @retval None
+*/
 void HAL_SPDIFRX_MspInit(SPDIFRX_HandleTypeDef* hspdifrx)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   RCC_PeriphCLKInitTypeDef PeriphClkInitStruct = {0};
   if(hspdifrx->Instance==SPDIFRX)
   {
-    /* USER CODE BEGIN SPDIFRX_MspInit 0 */
+  /* USER CODE BEGIN SPDIFRX_MspInit 0 */
 
-    /* USER CODE END SPDIFRX_MspInit 0 */
-
+  /* USER CODE END SPDIFRX_MspInit 0 */
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_SPDIFRX;
@@ -703,27 +693,26 @@ void HAL_SPDIFRX_MspInit(SPDIFRX_HandleTypeDef* hspdifrx)
     GPIO_InitStruct.Alternate = GPIO_AF9_SPDIF;
     HAL_GPIO_Init(SPDIF_RX0_GPIO_Port, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN SPDIFRX_MspInit 1 */
+  /* USER CODE BEGIN SPDIFRX_MspInit 1 */
 
-    /* USER CODE END SPDIFRX_MspInit 1 */
-
+  /* USER CODE END SPDIFRX_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief SPDIFRX MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param hspdifrx: SPDIFRX handle pointer
-  * @retval None
-  */
+* @brief SPDIFRX MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param hspdifrx: SPDIFRX handle pointer
+* @retval None
+*/
 void HAL_SPDIFRX_MspDeInit(SPDIFRX_HandleTypeDef* hspdifrx)
 {
   if(hspdifrx->Instance==SPDIFRX)
   {
-    /* USER CODE BEGIN SPDIFRX_MspDeInit 0 */
+  /* USER CODE BEGIN SPDIFRX_MspDeInit 0 */
 
-    /* USER CODE END SPDIFRX_MspDeInit 0 */
+  /* USER CODE END SPDIFRX_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_SPDIFRX_CLK_DISABLE();
 
@@ -732,29 +721,28 @@ void HAL_SPDIFRX_MspDeInit(SPDIFRX_HandleTypeDef* hspdifrx)
     */
     HAL_GPIO_DeInit(SPDIF_RX0_GPIO_Port, SPDIF_RX0_Pin);
 
-    /* USER CODE BEGIN SPDIFRX_MspDeInit 1 */
+  /* USER CODE BEGIN SPDIFRX_MspDeInit 1 */
 
-    /* USER CODE END SPDIFRX_MspDeInit 1 */
+  /* USER CODE END SPDIFRX_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief SPI MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param hspi: SPI handle pointer
-  * @retval None
-  */
+* @brief SPI MSP Initialization
+* This function configures the hardware resources used in this example
+* @param hspi: SPI handle pointer
+* @retval None
+*/
 void HAL_SPI_MspInit(SPI_HandleTypeDef* hspi)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   RCC_PeriphCLKInitTypeDef PeriphClkInitStruct = {0};
   if(hspi->Instance==SPI2)
   {
-    /* USER CODE BEGIN SPI2_MspInit 0 */
+  /* USER CODE BEGIN SPI2_MspInit 0 */
 
-    /* USER CODE END SPI2_MspInit 0 */
-
+  /* USER CODE END SPI2_MspInit 0 */
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_SPI2;
@@ -789,15 +777,15 @@ void HAL_SPI_MspInit(SPI_HandleTypeDef* hspi)
     GPIO_InitStruct.Alternate = GPIO_AF5_SPI2;
     HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN SPI2_MspInit 1 */
+  /* USER CODE BEGIN SPI2_MspInit 1 */
 
-    /* USER CODE END SPI2_MspInit 1 */
+  /* USER CODE END SPI2_MspInit 1 */
   }
   else if(hspi->Instance==SPI5)
   {
-    /* USER CODE BEGIN SPI5_MspInit 0 */
+  /* USER CODE BEGIN SPI5_MspInit 0 */
 
-    /* USER CODE END SPI5_MspInit 0 */
+  /* USER CODE END SPI5_MspInit 0 */
 
   /** Initializes the peripherals clock
   */
@@ -833,26 +821,26 @@ void HAL_SPI_MspInit(SPI_HandleTypeDef* hspi)
     GPIO_InitStruct.Alternate = GPIO_AF5_SPI5;
     HAL_GPIO_Init(GPIOJ, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN SPI5_MspInit 1 */
+  /* USER CODE BEGIN SPI5_MspInit 1 */
 
-    /* USER CODE END SPI5_MspInit 1 */
+  /* USER CODE END SPI5_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief SPI MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param hspi: SPI handle pointer
-  * @retval None
-  */
+* @brief SPI MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param hspi: SPI handle pointer
+* @retval None
+*/
 void HAL_SPI_MspDeInit(SPI_HandleTypeDef* hspi)
 {
   if(hspi->Instance==SPI2)
   {
-    /* USER CODE BEGIN SPI2_MspDeInit 0 */
+  /* USER CODE BEGIN SPI2_MspDeInit 0 */
 
-    /* USER CODE END SPI2_MspDeInit 0 */
+  /* USER CODE END SPI2_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_SPI2_CLK_DISABLE();
 
@@ -866,15 +854,15 @@ void HAL_SPI_MspDeInit(SPI_HandleTypeDef* hspi)
 
     HAL_GPIO_DeInit(GPIOC, PMOD_3_Pin|PMOD_2_Pin);
 
-    /* USER CODE BEGIN SPI2_MspDeInit 1 */
+  /* USER CODE BEGIN SPI2_MspDeInit 1 */
 
-    /* USER CODE END SPI2_MspDeInit 1 */
+  /* USER CODE END SPI2_MspDeInit 1 */
   }
   else if(hspi->Instance==SPI5)
   {
-    /* USER CODE BEGIN SPI5_MspDeInit 0 */
+  /* USER CODE BEGIN SPI5_MspDeInit 0 */
 
-    /* USER CODE END SPI5_MspDeInit 0 */
+  /* USER CODE END SPI5_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_SPI5_CLK_DISABLE();
 
@@ -888,50 +876,49 @@ void HAL_SPI_MspDeInit(SPI_HandleTypeDef* hspi)
 
     HAL_GPIO_DeInit(GPIOJ, ARD_D12_Pin|ARD_D11_Pin);
 
-    /* USER CODE BEGIN SPI5_MspDeInit 1 */
+  /* USER CODE BEGIN SPI5_MspDeInit 1 */
 
-    /* USER CODE END SPI5_MspDeInit 1 */
+  /* USER CODE END SPI5_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief TIM_OC MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param htim_oc: TIM_OC handle pointer
-  * @retval None
-  */
+* @brief TIM_OC MSP Initialization
+* This function configures the hardware resources used in this example
+* @param htim_oc: TIM_OC handle pointer
+* @retval None
+*/
 void HAL_TIM_OC_MspInit(TIM_HandleTypeDef* htim_oc)
 {
   if(htim_oc->Instance==TIM8)
   {
-    /* USER CODE BEGIN TIM8_MspInit 0 */
+  /* USER CODE BEGIN TIM8_MspInit 0 */
 
-    /* USER CODE END TIM8_MspInit 0 */
+  /* USER CODE END TIM8_MspInit 0 */
     /* Peripheral clock enable */
     __HAL_RCC_TIM8_CLK_ENABLE();
-    /* USER CODE BEGIN TIM8_MspInit 1 */
+  /* USER CODE BEGIN TIM8_MspInit 1 */
 
-    /* USER CODE END TIM8_MspInit 1 */
-
+  /* USER CODE END TIM8_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief TIM_Base MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param htim_base: TIM_Base handle pointer
-  * @retval None
-  */
+* @brief TIM_Base MSP Initialization
+* This function configures the hardware resources used in this example
+* @param htim_base: TIM_Base handle pointer
+* @retval None
+*/
 void HAL_TIM_Base_MspInit(TIM_HandleTypeDef* htim_base)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   if(htim_base->Instance==TIM13)
   {
-    /* USER CODE BEGIN TIM13_MspInit 0 */
+  /* USER CODE BEGIN TIM13_MspInit 0 */
 
-    /* USER CODE END TIM13_MspInit 0 */
+  /* USER CODE END TIM13_MspInit 0 */
     /* Peripheral clock enable */
     __HAL_RCC_TIM13_CLK_ENABLE();
 
@@ -946,10 +933,9 @@ void HAL_TIM_Base_MspInit(TIM_HandleTypeDef* htim_base)
     GPIO_InitStruct.Alternate = GPIO_AF9_TIM13;
     HAL_GPIO_Init(PMOD_14_ARD_D3_GPIO_Port, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN TIM13_MspInit 1 */
+  /* USER CODE BEGIN TIM13_MspInit 1 */
 
-    /* USER CODE END TIM13_MspInit 1 */
-
+  /* USER CODE END TIM13_MspInit 1 */
   }
 
 }
@@ -959,9 +945,9 @@ void HAL_TIM_MspPostInit(TIM_HandleTypeDef* htim)
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   if(htim->Instance==TIM8)
   {
-    /* USER CODE BEGIN TIM8_MspPostInit 0 */
+  /* USER CODE BEGIN TIM8_MspPostInit 0 */
 
-    /* USER CODE END TIM8_MspPostInit 0 */
+  /* USER CODE END TIM8_MspPostInit 0 */
 
     __HAL_RCC_GPIOJ_CLK_ENABLE();
     /**TIM8 GPIO Configuration
@@ -975,47 +961,47 @@ void HAL_TIM_MspPostInit(TIM_HandleTypeDef* htim)
     GPIO_InitStruct.Alternate = GPIO_AF3_TIM8;
     HAL_GPIO_Init(GPIOJ, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN TIM8_MspPostInit 1 */
+  /* USER CODE BEGIN TIM8_MspPostInit 1 */
 
-    /* USER CODE END TIM8_MspPostInit 1 */
+  /* USER CODE END TIM8_MspPostInit 1 */
   }
 
 }
 /**
-  * @brief TIM_OC MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param htim_oc: TIM_OC handle pointer
-  * @retval None
-  */
+* @brief TIM_OC MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param htim_oc: TIM_OC handle pointer
+* @retval None
+*/
 void HAL_TIM_OC_MspDeInit(TIM_HandleTypeDef* htim_oc)
 {
   if(htim_oc->Instance==TIM8)
   {
-    /* USER CODE BEGIN TIM8_MspDeInit 0 */
+  /* USER CODE BEGIN TIM8_MspDeInit 0 */
 
-    /* USER CODE END TIM8_MspDeInit 0 */
+  /* USER CODE END TIM8_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_TIM8_CLK_DISABLE();
-    /* USER CODE BEGIN TIM8_MspDeInit 1 */
+  /* USER CODE BEGIN TIM8_MspDeInit 1 */
 
-    /* USER CODE END TIM8_MspDeInit 1 */
+  /* USER CODE END TIM8_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief TIM_Base MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param htim_base: TIM_Base handle pointer
-  * @retval None
-  */
+* @brief TIM_Base MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param htim_base: TIM_Base handle pointer
+* @retval None
+*/
 void HAL_TIM_Base_MspDeInit(TIM_HandleTypeDef* htim_base)
 {
   if(htim_base->Instance==TIM13)
   {
-    /* USER CODE BEGIN TIM13_MspDeInit 0 */
+  /* USER CODE BEGIN TIM13_MspDeInit 0 */
 
-    /* USER CODE END TIM13_MspDeInit 0 */
+  /* USER CODE END TIM13_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_TIM13_CLK_DISABLE();
 
@@ -1024,29 +1010,28 @@ void HAL_TIM_Base_MspDeInit(TIM_HandleTypeDef* htim_base)
     */
     HAL_GPIO_DeInit(PMOD_14_ARD_D3_GPIO_Port, PMOD_14_ARD_D3_Pin);
 
-    /* USER CODE BEGIN TIM13_MspDeInit 1 */
+  /* USER CODE BEGIN TIM13_MspDeInit 1 */
 
-    /* USER CODE END TIM13_MspDeInit 1 */
+  /* USER CODE END TIM13_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief UART MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param huart: UART handle pointer
-  * @retval None
-  */
+* @brief UART MSP Initialization
+* This function configures the hardware resources used in this example
+* @param huart: UART handle pointer
+* @retval None
+*/
 void HAL_UART_MspInit(UART_HandleTypeDef* huart)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   RCC_PeriphCLKInitTypeDef PeriphClkInitStruct = {0};
   if(huart->Instance==UART8)
   {
-    /* USER CODE BEGIN UART8_MspInit 0 */
+  /* USER CODE BEGIN UART8_MspInit 0 */
 
-    /* USER CODE END UART8_MspInit 0 */
-
+  /* USER CODE END UART8_MspInit 0 */
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_UART8;
@@ -1071,15 +1056,15 @@ void HAL_UART_MspInit(UART_HandleTypeDef* huart)
     GPIO_InitStruct.Alternate = GPIO_AF8_UART8;
     HAL_GPIO_Init(GPIOJ, &GPIO_InitStruct);
 
-    /* USER CODE BEGIN UART8_MspInit 1 */
+  /* USER CODE BEGIN UART8_MspInit 1 */
 
-    /* USER CODE END UART8_MspInit 1 */
+  /* USER CODE END UART8_MspInit 1 */
   }
   else if(huart->Instance==USART1)
   {
-    /* USER CODE BEGIN USART1_MspInit 0 */
+  /* USER CODE BEGIN USART1_MspInit 0 */
 
-    /* USER CODE END USART1_MspInit 0 */
+  /* USER CODE END USART1_MspInit 0 */
 
   /** Initializes the peripherals clock
   */
@@ -1092,26 +1077,26 @@ void HAL_UART_MspInit(UART_HandleTypeDef* huart)
 
     /* Peripheral clock enable */
     __HAL_RCC_USART1_CLK_ENABLE();
-    /* USER CODE BEGIN USART1_MspInit 1 */
+  /* USER CODE BEGIN USART1_MspInit 1 */
 
-    /* USER CODE END USART1_MspInit 1 */
+  /* USER CODE END USART1_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief UART MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param huart: UART handle pointer
-  * @retval None
-  */
+* @brief UART MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param huart: UART handle pointer
+* @retval None
+*/
 void HAL_UART_MspDeInit(UART_HandleTypeDef* huart)
 {
   if(huart->Instance==UART8)
   {
-    /* USER CODE BEGIN UART8_MspDeInit 0 */
+  /* USER CODE BEGIN UART8_MspDeInit 0 */
 
-    /* USER CODE END UART8_MspDeInit 0 */
+  /* USER CODE END UART8_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_UART8_CLK_DISABLE();
 
@@ -1121,40 +1106,39 @@ void HAL_UART_MspDeInit(UART_HandleTypeDef* huart)
     */
     HAL_GPIO_DeInit(GPIOJ, ARD_D0_Pin|ARD_D1_Pin);
 
-    /* USER CODE BEGIN UART8_MspDeInit 1 */
+  /* USER CODE BEGIN UART8_MspDeInit 1 */
 
-    /* USER CODE END UART8_MspDeInit 1 */
+  /* USER CODE END UART8_MspDeInit 1 */
   }
   else if(huart->Instance==USART1)
   {
-    /* USER CODE BEGIN USART1_MspDeInit 0 */
+  /* USER CODE BEGIN USART1_MspDeInit 0 */
 
-    /* USER CODE END USART1_MspDeInit 0 */
+  /* USER CODE END USART1_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_USART1_CLK_DISABLE();
-    /* USER CODE BEGIN USART1_MspDeInit 1 */
+  /* USER CODE BEGIN USART1_MspDeInit 1 */
 
-    /* USER CODE END USART1_MspDeInit 1 */
+  /* USER CODE END USART1_MspDeInit 1 */
   }
 
 }
 
 /**
-  * @brief PCD MSP Initialization
-  * This function configures the hardware resources used in this example
-  * @param hpcd: PCD handle pointer
-  * @retval None
-  */
+* @brief PCD MSP Initialization
+* This function configures the hardware resources used in this example
+* @param hpcd: PCD handle pointer
+* @retval None
+*/
 void HAL_PCD_MspInit(PCD_HandleTypeDef* hpcd)
 {
   GPIO_InitTypeDef GPIO_InitStruct = {0};
   RCC_PeriphCLKInitTypeDef PeriphClkInitStruct = {0};
   if(hpcd->Instance==USB_OTG_HS)
   {
-    /* USER CODE BEGIN USB_OTG_HS_PCD_MspInit 0 */
+  /* USER CODE BEGIN USB_OTG_HS_MspInit 0 */
 
-    /* USER CODE END USB_OTG_HS_PCD_MspInit 0 */
-
+  /* USER CODE END USB_OTG_HS_MspInit 0 */
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_USB;
@@ -1163,7 +1147,6 @@ void HAL_PCD_MspInit(PCD_HandleTypeDef* hpcd)
     {
       Error_Handler();
     }
-
   /** Enable USB Voltage detector
   */
     HAL_PWREx_EnableUSBVoltageDetector();
@@ -1226,27 +1209,26 @@ void HAL_PCD_MspInit(PCD_HandleTypeDef* hpcd)
     /* Peripheral clock enable */
     __HAL_RCC_USB_OTG_HS_CLK_ENABLE();
     __HAL_RCC_USB_OTG_HS_ULPI_CLK_ENABLE();
-    /* USER CODE BEGIN USB_OTG_HS_PCD_MspInit 1 */
+  /* USER CODE BEGIN USB_OTG_HS_MspInit 1 */
 
-    /* USER CODE END USB_OTG_HS_PCD_MspInit 1 */
-
+  /* USER CODE END USB_OTG_HS_MspInit 1 */
   }
 
 }
 
 /**
-  * @brief PCD MSP De-Initialization
-  * This function freeze the hardware resources used in this example
-  * @param hpcd: PCD handle pointer
-  * @retval None
-  */
+* @brief PCD MSP De-Initialization
+* This function freeze the hardware resources used in this example
+* @param hpcd: PCD handle pointer
+* @retval None
+*/
 void HAL_PCD_MspDeInit(PCD_HandleTypeDef* hpcd)
 {
   if(hpcd->Instance==USB_OTG_HS)
   {
-    /* USER CODE BEGIN USB_OTG_HS_PCD_MspDeInit 0 */
+  /* USER CODE BEGIN USB_OTG_HS_MspDeInit 0 */
 
-    /* USER CODE END USB_OTG_HS_PCD_MspDeInit 0 */
+  /* USER CODE END USB_OTG_HS_MspDeInit 0 */
     /* Peripheral clock disable */
     __HAL_RCC_USB_OTG_HS_CLK_DISABLE();
     __HAL_RCC_USB_OTG_HS_ULPI_CLK_DISABLE();
@@ -1276,9 +1258,9 @@ void HAL_PCD_MspDeInit(PCD_HandleTypeDef* hpcd)
 
     HAL_GPIO_DeInit(GPIOA, ULPI_CK_Pin|ULPI_D0_Pin);
 
-    /* USER CODE BEGIN USB_OTG_HS_PCD_MspDeInit 1 */
+  /* USER CODE BEGIN USB_OTG_HS_MspDeInit 1 */
 
-    /* USER CODE END USB_OTG_HS_PCD_MspDeInit 1 */
+  /* USER CODE END USB_OTG_HS_MspDeInit 1 */
   }
 
 }
@@ -1552,7 +1534,6 @@ void HAL_SAI_MspInit(SAI_HandleTypeDef* hsai)
     if(hsai->Instance==SAI1_Block_A)
     {
     /* Peripheral clock enable */
-
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_SAI1;
@@ -1592,7 +1573,6 @@ void HAL_SAI_MspInit(SAI_HandleTypeDef* hsai)
     if(hsai->Instance==SAI1_Block_B)
     {
       /* Peripheral clock enable */
-
   /** Initializes the peripherals clock
   */
     PeriphClkInitStruct.PeriphClockSelection = RCC_PERIPHCLK_SAI1;
@@ -1664,3 +1644,4 @@ void HAL_SAI_MspDeInit(SAI_HandleTypeDef* hsai)
 /* USER CODE BEGIN 1 */
 
 /* USER CODE END 1 */
+

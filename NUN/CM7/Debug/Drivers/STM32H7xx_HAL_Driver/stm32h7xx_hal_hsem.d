@@ -1,5 +1,5 @@
 Drivers/STM32H7xx_HAL_Driver/stm32h7xx_hal_hsem.o: \
- C:/Users/dmaybao/Desktop/PROY/NUN/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c \
+ C:/Users/dmaybao/Desktop/sisemb_proyecto/NUN/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c \
  ../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h \
  ../Core/Inc/stm32h7xx_hal_conf.h \
  ../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_rcc.h \
@@ -11,7 +11,6 @@ Drivers/STM32H7xx_HAL_Driver/stm32h7xx_hal_hsem.o: \
  ../../Drivers/CMSIS/Include/cmsis_compiler.h \
  ../../Drivers/CMSIS/Include/cmsis_gcc.h \
  ../../Drivers/CMSIS/Include/mpu_armv7.h \
- ../../Drivers/CMSIS/Include/cachel1_armv7.h \
  ../../Drivers/CMSIS/Device/ST/STM32H7xx/Include/system_stm32h7xx.h \
  ../../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h \
  ../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_rcc_ex.h \
@@ -42,7 +41,6 @@ Drivers/STM32H7xx_HAL_Driver/stm32h7xx_hal_hsem.o: \
 ../../Drivers/CMSIS/Include/cmsis_compiler.h:
 ../../Drivers/CMSIS/Include/cmsis_gcc.h:
 ../../Drivers/CMSIS/Include/mpu_armv7.h:
-../../Drivers/CMSIS/Include/cachel1_armv7.h:
 ../../Drivers/CMSIS/Device/ST/STM32H7xx/Include/system_stm32h7xx.h:
 ../../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h:
 ../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_rcc_ex.h:

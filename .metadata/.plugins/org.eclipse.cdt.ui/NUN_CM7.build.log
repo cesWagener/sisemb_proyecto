@@ -1,10 +1,10 @@
-20:10:55 **** Incremental Build of configuration Debug for project NUN_CM7 ****
+21:04:48 **** Incremental Build of configuration Debug for project NUN_CM7 ****
 make -j28 all 
 arm-none-eabi-size  NUN_CM7.elf 
    text	   data	    bss	    dec	    hex	filename
-  27520	    124	   2172	  29816	   7478	NUN_CM7.elf
+  26108	    124	   2164	  28396	   6eec	NUN_CM7.elf
 Finished building: default.size.stdout
  
 
-20:10:55 Build Finished. 0 errors, 0 warnings. (took 127ms)
+21:04:48 Build Finished. 0 errors, 0 warnings. (took 141ms)
 

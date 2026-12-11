@@ -49,7 +49,6 @@
 
 /* Includes ------------------------------------------------------------------*/
 #include "stm32h7xx_hal.h"
-#include "stm32h7xx_ll_delayblock.h"
 
 /** @addtogroup STM32H7xx_HAL_Driver
   * @{
@@ -64,13 +63,7 @@
 
 /* Private typedef -----------------------------------------------------------*/
 /* Private define ------------------------------------------------------------*/
-/** @defgroup DelayBlock_LL_Private_Defines Delay Block Low Layer Private Defines
-  * @{
-  */
 #define DLYB_TIMEOUT 0xFFU
-/**
-  * @}
-  */
 /* Private macro -------------------------------------------------------------*/
 /* Private variables ---------------------------------------------------------*/
 /* Private function prototypes -----------------------------------------------*/
