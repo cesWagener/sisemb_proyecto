@@ -198,14 +198,23 @@ void enviar_cadena(char* cad){
 
 
 void link_UART_to_Xbee(){
-	char caracter;
-	while  ((USART1->ISR & (1 << 5)) == 0  && (UART8->ISR & (1 << 7)) == 0 );  //Lee bit RXNE
-	UART8->TDR = USART1->RDR;
+
+    if ((USART1->ISR & (1 << 5)) != 0){
+
+        while ((UART8->ISR & (1 << 7)) == 0);
+
+        UART8->TDR = USART1->RDR;
+    }
 }
+
 void link_Xbee_to_UART(){
-	char caracter;
-	while  ((UART8->ISR & (1 << 5)) == 0 && ((USART1->ISR && (1 << 7)) == 0 ) ); //Lee bit RXNE
-	USART1->TDR  = UART8->RDR;
+
+    if ((UART8->ISR & (1 << 5)) != 0){
+
+        while ((USART1->ISR & (1 << 7)) == 0);
+
+        USART1->TDR = UART8->RDR;
+    }
 }
 /* USER CODE END 0 */
 
@@ -335,7 +344,6 @@ PD13     ------ I2C4_SDA
 
    for(;;){
 //	link_UART_to_Xbee();
-
 	    link_UART_to_Xbee();
 	    link_Xbee_to_UART();
 
