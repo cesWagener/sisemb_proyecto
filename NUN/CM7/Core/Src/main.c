@@ -33,7 +33,7 @@
   char datos4[7]={0x40,0x00,0x00,0x00,0x00,0x00,0x00};
   char datos5[1]={0};
   uint8_t datos_rx[6];
-  char cadena[20];
+  char cadena[100];
   int enviados,recibidos;
   char error;
 
@@ -68,13 +68,12 @@
 
 /* Private macro -------------------------------------------------------------*/
 /* USER CODE BEGIN PM */
-
+I2C_HandleTypeDef hi2c4;
 /* USER CODE END PM */
 
 /* Private variables ---------------------------------------------------------*/
 
-I2C_HandleTypeDef hi2c4;
-
+UART_HandleTypeDef huart8;
 UART_HandleTypeDef huart1;
 
 /* USER CODE BEGIN PV */
@@ -100,7 +99,7 @@ void SystemClock_Config(void);
 void PeriphCommonClock_Config(void);
 static void MX_GPIO_Init(void);
 static void MX_USART1_UART_Init(void);
-static void MX_I2C4_Init(void);
+static void MX_UART8_Init(void);
 /* USER CODE BEGIN PFP */
 
 /* USER CODE END PFP */
@@ -141,8 +140,76 @@ void HAL_I2C_MspInit__()
   /* USER CODE BEGIN I2C4_MspInit 1 */
 
   /* USER CODE END I2C4_MspInit 1 */
+}
+
+void recibir_cadena_Xbee(char* cad){
+	   	uint8_t caracter,i, flag ;
+	   	i = 0;
+	   	flag = 0;
+	   	while (flag == 0) {
+			while  ((UART8->CR1 && (1 << 5)) == 0 ); //Lee bit RXNE
+			caracter = UART8->RDR;
+
+			if (caracter != 13 || caracter != 10){  //Si no es un ENTER
+				cad [i] = caracter;
+				i++;
+			}
+			else
+				flag = 1;
+		   }
+	   }
+void enviar_cadena_Xbee(char* cad){
+	   	uint8_t i = 0;
+
+	   		while(cad[i] != 0){
+	   			while  ((UART8->CR1 && (1 << 7)) == 0 ); //Lee bit TXE
+	   				UART8->TDR = cad[i];
+	   			i++;
+	   		}
+
+	   	}
+void recibir_cadena(char* cad){
+	   	uint8_t caracter,i, flag ;
+	   	i = 0;
+	   	flag = 0;
+	   	while (flag == 0) {
+	   		while  ((USART1->CR1 && (1 << 5)) == 0 ); //Lee bit RXNE
+			caracter = USART1->RDR;
+
+			if (caracter != 13 || caracter != 10){  //Si no es un ENTER
+				cad [i] = caracter;
+				i++;
+			}
+			else
+				flag = 1;
+		   }
+	   }
+void enviar_cadena(char* cad){
+	   	uint8_t i = 0;
+
+	   		while(cad[i] != 0){
+	   			while  ((USART1->CR1 && (1 << 7)) == 0 ); //Lee bit TXE
+	   				USART1->TDR = cad[i];
+	   			i++;
+	   		}
+
+	   	}
 
 
+
+void link_UART_to_Xbee(){
+	char caracter;
+	while  ((USART1->CR1 && (1 << 5)) == 0 );  //Lee bit RXNE
+	caracter = USART1->RDR;
+	while  ((UART8->CR1 && (1 << 7)) == 0 ); //Lee bit TXE
+	UART8->TDR = caracter;
+}
+void link_Xbee_to_UART(){
+	char caracter;
+	while  ((UART8->CR1 && (1 << 5)) == 0 ); //Lee bit RXNE
+	caracter = UART8->RDR;
+	while  ((USART1->CR1 && (1 << 7)) == 0 ); //Lee bit TXE
+	USART1->TDR = caracter;
 }
 /* USER CODE END 0 */
 
@@ -150,7 +217,6 @@ void HAL_I2C_MspInit__()
   * @brief  The application entry point.
   * @retval int
   */
-extern void funcion(uint8_t *);
 int main(void)
 {
   /* USER CODE BEGIN 1 */
@@ -201,7 +267,6 @@ Error_Handler();
 }
 /* USER CODE END Boot_Mode_Sequence_2 */
 
-
   /* USER CODE BEGIN SysInit */
 
 /**I2C4 GPIO Configuration
@@ -228,7 +293,7 @@ PD13     ------ I2C4_SDA
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   MX_USART1_UART_Init();
-  MX_I2C4_Init();
+  MX_UART8_Init();
   /* USER CODE BEGIN 2 */
   //PD12 y PD13, alternate function 4. pág 96 del datasheet
   //Port D pertence a AHB4
@@ -269,30 +334,24 @@ PD13     ------ I2C4_SDA
    HAL_Delay(1);
 
    for(;;){
+//	link_UART_to_Xbee();
 
-    if (HAL_I2C_Master_Receive(&hi2c4,ADDR_NUNCHUCK, datos_rx, 6, HAL_MAX_DELAY)==HAL_OK){
+	sprintf(cadena,"+++");
+	enviar_cadena_Xbee(cadena);
+	HAL_Delay(1000);
+	link_Xbee_to_UART();
+
+
+	//enviar_cadena_Xbee("+++")
+  /*  if (HAL_I2C_Master_Receive(&hi2c4,ADDR_NUNCHUCK, datos_rx, 6, HAL_MAX_DELAY)==HAL_OK){
 	funcion(datos_rx);
-   	sprintf(cadena,"POSX:%d ",posx);
-   	enviar_serie(cadena);HAL_Delay(1);
-   /*sprintf(cadena," POS_Y: %d, ",posy);
-   	enviar_serie(cadena);HAL_Delay(1);
-   	sprintf(cadena," ACCEL_X: %d, ",accelx);
-   	enviar_serie(cadena);HAL_Delay(1);
-   	sprintf(cadena," ACCEL_Y: %d, ",accely);
-   	enviar_serie(cadena);HAL_Delay(1);
-   	sprintf(cadena," ACCEL_Z: %d, ",accelz);
-   	enviar_serie(cadena);HAL_Delay(1);
-   	sprintf(cadena," BOT_C: %d, ",botC);
-   	enviar_serie(cadena);HAL_Delay(1);
-   	sprintf(cadena," BOT_Z: %d, ",botZ);
-   	enviar_serie(cadena);HAL_Delay(1);*/
     }else{
     	enviar_serie("Error");
     }
       	HAL_Delay(1);
    	error=I2C1_SendBlock(datos5,1);
-
-   	HAL_Delay(1000);
+*/
+  // 	HAL_Delay(1000);
    }
   /* USER CODE END 2 */
 
@@ -397,48 +456,50 @@ void PeriphCommonClock_Config(void)
 }
 
 /**
-  * @brief I2C4 Initialization Function
+  * @brief UART8 Initialization Function
   * @param None
   * @retval None
   */
-static void MX_I2C4_Init(void)
+static void MX_UART8_Init(void)
 {
 
-  /* USER CODE BEGIN I2C4_Init 0 */
+  /* USER CODE BEGIN UART8_Init 0 */
 
-  /* USER CODE END I2C4_Init 0 */
+  /* USER CODE END UART8_Init 0 */
 
-  /* USER CODE BEGIN I2C4_Init 1 */
+  /* USER CODE BEGIN UART8_Init 1 */
 
-  /* USER CODE END I2C4_Init 1 */
-  hi2c4.Instance = I2C4;
-  hi2c4.Init.Timing = 0x10707DBC;
-  hi2c4.Init.OwnAddress1 = 0;
-  hi2c4.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
-  hi2c4.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
-  hi2c4.Init.OwnAddress2 = 0;
-  hi2c4.Init.OwnAddress2Masks = I2C_OA2_NOMASK;
-  hi2c4.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
-  hi2c4.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
-  if (HAL_I2C_Init(&hi2c4) != HAL_OK)
+  /* USER CODE END UART8_Init 1 */
+  huart8.Instance = UART8;
+  huart8.Init.BaudRate = 9600;
+  huart8.Init.WordLength = UART_WORDLENGTH_8B;
+  huart8.Init.StopBits = UART_STOPBITS_1;
+  huart8.Init.Parity = UART_PARITY_NONE;
+  huart8.Init.Mode = UART_MODE_TX_RX;
+  huart8.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+  huart8.Init.OverSampling = UART_OVERSAMPLING_16;
+  huart8.Init.OneBitSampling = UART_ONE_BIT_SAMPLE_DISABLE;
+  huart8.Init.ClockPrescaler = UART_PRESCALER_DIV1;
+  huart8.AdvancedInit.AdvFeatureInit = UART_ADVFEATURE_NO_INIT;
+  if (HAL_UART_Init(&huart8) != HAL_OK)
   {
     Error_Handler();
   }
-  /** Configure Analogue filter
-  */
-  if (HAL_I2CEx_ConfigAnalogFilter(&hi2c4, I2C_ANALOGFILTER_ENABLE) != HAL_OK)
+  if (HAL_UARTEx_SetTxFifoThreshold(&huart8, UART_TXFIFO_THRESHOLD_1_8) != HAL_OK)
   {
     Error_Handler();
   }
-  /** Configure Digital filter
-  */
-  if (HAL_I2CEx_ConfigDigitalFilter(&hi2c4, 0) != HAL_OK)
+  if (HAL_UARTEx_SetRxFifoThreshold(&huart8, UART_RXFIFO_THRESHOLD_1_8) != HAL_OK)
   {
     Error_Handler();
   }
-  /* USER CODE BEGIN I2C4_Init 2 */
+  if (HAL_UARTEx_DisableFifoMode(&huart8) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  /* USER CODE BEGIN UART8_Init 2 */
 
-  /* USER CODE END I2C4_Init 2 */
+  /* USER CODE END UART8_Init 2 */
 
 }
 
@@ -503,7 +564,6 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOC_CLK_ENABLE();
   __HAL_RCC_GPIOA_CLK_ENABLE();
   __HAL_RCC_GPIOH_CLK_ENABLE();
-  __HAL_RCC_GPIOD_CLK_ENABLE();
 
   /*Configure GPIO pin : CEC_CK_MCO1_Pin */
   GPIO_InitStruct.Pin = CEC_CK_MCO1_Pin;
@@ -551,4 +611,3 @@ void assert_failed(uint8_t *file, uint32_t line)
 }
 #endif /* USE_FULL_ASSERT */
 
-/************************ (C) COPYRIGHT STMicroelectronics *****END OF FILE****/
