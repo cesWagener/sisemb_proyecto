@@ -14,6 +14,7 @@ extern HardwareSerial Serial;
 #define Izq_DOWN 300
 #define Der_DOWN 450
 
+
 #define Stop 0
 
 void setup() {
@@ -114,13 +115,13 @@ void loop() {
       OCR4A = Stop; 
       OCR3A = Izq_UP;
     }
-    if (c == 'j'){  //Atras despacio
-      OCR4A = 400; 
-      OCR3A = 250;
+    if (c == 'o'){
+      OCR4A = Der_DOWN + 70; 
+      OCR3A = Izq_DOWN + 70;
     }
-    if (c == 'k'){ //Delante despacio
-      OCR4A = 150; 
-      OCR3A = 225;
+    if (c == 'p'){
+      OCR4A = Der_UP - 70; 
+      OCR3A = Izq_UP - 70;
     }
   }
 
