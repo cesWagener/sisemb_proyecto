@@ -147,7 +147,7 @@ void recibir_cadena_Xbee(char* cad){
 	   	i = 0;
 	   	flag = 0;
 	   	while (flag == 0) {
-			while  ((UART8->CR1 && (1 << 5)) == 0 ); //Lee bit RXNE
+			while  ((UART8->ISR && (1 << 5)) == 0 ); //Lee bit RXNE
 			caracter = UART8->RDR;
 
 			if (caracter != 13 || caracter != 10){  //Si no es un ENTER
@@ -162,7 +162,7 @@ void enviar_cadena_Xbee(char* cad){
 	   	uint8_t i = 0;
 
 	   		while(cad[i] != 0){
-	   			while  ((UART8->CR1 && (1 << 7)) == 0 ); //Lee bit TXE
+	   			while  ((UART8->ISR && (1 << 7)) == 0 ); //Lee bit TXE
 	   				UART8->TDR = cad[i];
 	   			i++;
 	   		}
@@ -173,7 +173,7 @@ void recibir_cadena(char* cad){
 	   	i = 0;
 	   	flag = 0;
 	   	while (flag == 0) {
-	   		while  ((USART1->CR1 && (1 << 5)) == 0 ); //Lee bit RXNE
+	   		while  ((USART1->ISR && (1 << 5)) == 0 ); //Lee bit RXNE
 			caracter = USART1->RDR;
 
 			if (caracter != 13 || caracter != 10){  //Si no es un ENTER
@@ -188,7 +188,7 @@ void enviar_cadena(char* cad){
 	   	uint8_t i = 0;
 
 	   		while(cad[i] != 0){
-	   			while  ((USART1->CR1 && (1 << 7)) == 0 ); //Lee bit TXE
+	   			while  ((USART1->ISR && (1 << 7)) == 0 ); //Lee bit TXE
 	   				USART1->TDR = cad[i];
 	   			i++;
 	   		}
@@ -199,17 +199,13 @@ void enviar_cadena(char* cad){
 
 void link_UART_to_Xbee(){
 	char caracter;
-	while  ((USART1->CR1 && (1 << 5)) == 0 );  //Lee bit RXNE
-	caracter = USART1->RDR;
-	while  ((UART8->CR1 && (1 << 7)) == 0 ); //Lee bit TXE
-	UART8->TDR = caracter;
+	while  ((USART1->ISR & (1 << 5)) == 0  && (UART8->ISR & (1 << 7)) == 0 );  //Lee bit RXNE
+	UART8->TDR = USART1->RDR;
 }
 void link_Xbee_to_UART(){
 	char caracter;
-	while  ((UART8->CR1 && (1 << 5)) == 0 ); //Lee bit RXNE
-	caracter = UART8->RDR;
-	while  ((USART1->CR1 && (1 << 7)) == 0 ); //Lee bit TXE
-	USART1->TDR = caracter;
+	while  ((UART8->ISR & (1 << 5)) == 0 && ((USART1->ISR && (1 << 7)) == 0 ) ); //Lee bit RXNE
+	USART1->TDR  = UART8->RDR;
 }
 /* USER CODE END 0 */
 
@@ -307,6 +303,10 @@ PD13     ------ I2C4_SDA
   GPIOD->OTYPER|=0x3000;
   GPIOD->PUPDR=0;
 
+  //inicializar J8 y J9
+
+
+
 
   error=I2C1_SendBlock(datos1,2);
 
@@ -336,10 +336,8 @@ PD13     ------ I2C4_SDA
    for(;;){
 //	link_UART_to_Xbee();
 
-	sprintf(cadena,"+++");
-	enviar_cadena_Xbee(cadena);
-	HAL_Delay(1000);
-	link_Xbee_to_UART();
+	    link_UART_to_Xbee();
+	    link_Xbee_to_UART();
 
 
 	//enviar_cadena_Xbee("+++")
@@ -564,6 +562,7 @@ static void MX_GPIO_Init(void)
   __HAL_RCC_GPIOC_CLK_ENABLE();
   __HAL_RCC_GPIOA_CLK_ENABLE();
   __HAL_RCC_GPIOH_CLK_ENABLE();
+  __HAL_RCC_GPIOJ_CLK_ENABLE();
 
   /*Configure GPIO pin : CEC_CK_MCO1_Pin */
   GPIO_InitStruct.Pin = CEC_CK_MCO1_Pin;
