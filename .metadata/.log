@@ -4655,3 +4655,1557 @@ org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo 
 	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
 	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
 	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:46.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:46.140
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:47.144
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:47.144
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:48.146
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:48.146
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:49.124
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:49.126
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:50.123
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:50.125
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:51.138
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:51.138
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:52.132
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:52.133
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:53.148
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:53.148
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:54.144
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:54.152
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:55.139
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:55.139
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:56.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:56.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:57.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:57.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:58.130
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:58.130
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:24:59.139
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:24:59.139
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:00.131
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:00.131
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:01.144
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:01.144
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:02.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:02.127
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:03.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:03.127
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:04.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:04.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:05.130
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:05.133
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:06.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:06.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:07.142
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:07.144
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:08.128
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:08.131
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:09.130
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:09.131
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:10.139
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:10.141
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:11.144
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:11.144
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:12.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:12.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:13.128
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:13.128
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:14.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:14.127
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:15.128
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:15.128
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:16.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:16.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:17.147
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:17.147
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:18.128
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:18.128
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:19.131
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:19.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:20.131
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:20.133
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:21.141
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:21.143
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:22.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:22.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:23.139
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:23.139
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:24.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:24.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:25.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:25.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:26.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:26.144
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:27.133
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:27.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:28.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:28.127
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:29.133
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:29.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:30.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:30.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:31.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:31.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:32.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:32.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:33.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:33.127
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:34.142
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:34.145
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:35.145
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:35.149
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:36.150
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:36.150
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:37.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:37.127
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:38.149
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:38.149
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:39.151
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:39.152
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:40.139
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:40.143
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:41.131
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:41.133
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:42.146
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:42.146
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:43.152
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:43.152
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:44.143
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:44.150
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:45.152
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:45.162
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:46.147
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:46.147
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:47.151
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:47.152
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:48.141
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:48.141
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:49.149
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:49.151
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:50.158
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:50.160
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:51.149
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:51.162
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:52.128
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:52.128
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:53.143
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:53.145
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:54.134
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:54.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:55.134
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:55.134
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:56.125
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:56.125
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:57.128
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:57.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:58.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:58.138
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:25:59.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:25:59.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:00.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:00.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:01.140
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:01.142
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:02.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:02.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:03.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:03.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:04.143
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:04.143
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:05.129
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:05.129
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:06.147
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:06.150
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:07.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:07.132
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:08.143
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:08.143
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:09.129
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:09.144
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:10.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:10.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:11.154
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:11.154
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:12.132
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:12.133
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:13.157
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:13.160
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:14.159
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:14.161
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:15.145
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:15.149
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:16.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:16.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:17.139
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:17.139
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:18.132
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:18.133
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:19.149
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:19.151
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:20.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:20.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:21.147
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:21.148
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:22.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:22.127
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:23.143
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:23.143
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:24.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:24.144
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:25.147
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:25.149
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:26.128
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:26.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:27.134
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:27.144
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:28.135
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:28.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:29.134
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:29.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:30.131
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:30.134
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:31.126
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:31.126
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:32.131
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:32.132
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:33.137
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:33.138
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:34.137
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:34.138
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:35.136
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:35.136
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 1 1 2026-12-22 18:26:36.127
+!MESSAGE Executed command cmd.exe /c ""wmic.exe" path Win32_PNPEntity WHERE "Name LIKE '%(COM%'" get Name,Manufacturer /format:rawxml":
+
+
+!ENTRY com.st.stm32cube.ide.mpu.remote.serial 4 0 2026-12-22 18:26:36.135
+!MESSAGE Failed to parse command output
+!STACK 0
+org.xml.sax.SAXParseException; lineNumber: 1; columnNumber: 1; Final de archivo prematuro.
+	at java.xml/com.sun.org.apache.xerces.internal.parsers.DOMParser.parse(DOMParser.java:262)
+	at java.xml/com.sun.org.apache.xerces.internal.jaxp.DocumentBuilderImpl.parse(DocumentBuilderImpl.java:342)
+	at com.st.stm32cube.ide.mpu.remote.serial.internal.SerialPortProviderWindows.run(SerialPortProviderWindows.java:166)
+	at java.base/java.util.TimerThread.mainLoop(Timer.java:566)
+	at java.base/java.util.TimerThread.run(Timer.java:516)
