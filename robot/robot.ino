@@ -24,11 +24,11 @@ void setup() {
   Serial1.print("+++");  // ponemos XBee en modo comando
   delay(1600);
 
-  Serial3.print("ATID0404,");
+  Serial3.print("ATID7FFF,");
   Serial3.print("SH,");
-  Serial3.print("SL,");
   Serial3.print("DH0013A200,");
-  Serial3.print("DL408D408F,");
+  Serial3.print("SL,");
+  Serial3.print("DL408D4033,");
   Serial3.println("CN");  //Salimos del modo comando
   delay(2000);
   pinMode(16, OUTPUT);  //motor 1
